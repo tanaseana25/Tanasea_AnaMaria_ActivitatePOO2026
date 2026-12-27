@@ -139,6 +139,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Seminar14oct.cpp" />
+    <ClCompile Include="Seminar18nov.cpp" />
+    <ClCompile Include="Seminar21oct.cpp" />
+    <ClCompile Include="Seminar28oct.cpp" />
+    <ClCompile Include="Seminar4nov.cpp" />
+    <ClCompile Include="Seminar9dec.cpp" />
     <ClCompile Include="Tanasea_AnaMaria_ActivitatePOO2026.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
