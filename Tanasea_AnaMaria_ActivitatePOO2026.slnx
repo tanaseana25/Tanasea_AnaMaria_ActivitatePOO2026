@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tanasea_AnaMaria_ActivitatePOO2026/Tanasea_AnaMaria_ActivitatePOO2026.vcxproj" />
+</Solution>
